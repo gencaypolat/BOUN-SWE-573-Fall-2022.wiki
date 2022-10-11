@@ -1,5 +1,6 @@
 # Week 1
 **Time Spent: 10h**
+
 The 1st week assignments are the following; 
 * create a new GitHub repository for the project and add the instructor as a collaborator 
 * study Git as a version management system  

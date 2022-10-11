@@ -1,10 +1,11 @@
 # Week 1
+**Time Spent: 10h**
 The 1st week assignments are the following; 
 * create a new GitHub repository for the project and add the instructor as a collaborator 
 * study Git as a version management system  
-* examine the Wikidata
+* examine the Wikidata   
 * document the learnings by using the Wiki Markdown language
-## Introduction to Git and GitHub
+## Introduction to Git
 Git is a widely used version control system for tracking the changes of the software development projects. It is free for everyone and used to handle projects in any scale. 
 Git allows multiple project members to contribute to the project on a non-linear development with countless branches. It is very important and critical feature of Git, because software developers may experience conflicts with each other, especially while they are building a new feature on the project. For this purpose Git uses branches to save your changes until they are complete. While the master branch (the main branch) is stable, you can work on a branch. When you're finished, you can combine it with the main branch. In this way, Git allows users to create multiple branches where they find an environment to work on and review other team members' code. The new features are then merged into the main branch, and the system alerts the user if there are any conflicts between the codes. Additionally, Git allows for the logging of changes and the creation of versions with tags, meaning that developers can use git to roll back to earlier versions and earlier commits.
 
@@ -14,6 +15,8 @@ Three stages exist in the Git workflow;
 * Working directory: Make changes on your working directory 
 * Index: Stage the files and add snapshots of them to your staging area
 * Git repository: Make commit that stores the snapshots permanently to your Git directory. Checkout whether any new version exists or not.
+
+Link for the Youtube video that explains GitHub issues: https://www.youtube.com/watch?v=RGOj5yH7evk&t=823s
 
 ## Basic Git Commands
 * git init

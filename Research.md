@@ -8,6 +8,8 @@ The 1st week assignments are the following;
 Git is a widely used version control system for tracking the changes of the software development projects. It is free for everyone and used to handle projects in any scale. 
 Git allows multiple project members to contribute to the project on a non-linear development with countless branches. It is very important and critical feature of Git, because software developers may experience conflicts with each other, especially while they are building a new feature on the project. For this purpose Git uses branches to save your changes until they are complete. While the master branch (the main branch) is stable, you can work on a branch. When you're finished, you can combine it with the main branch. In this way, Git allows users to create multiple branches where they find an environment to work on and review other team members' code. The new features are then merged into the main branch, and the system alerts the user if there are any conflicts between the codes. Additionally, Git allows for the logging of changes and the creation of versions with tags, meaning that developers can use git to roll back to earlier versions and earlier commits.
 
+
+
 Three stages exist in the Git workflow;
 * Working directory: Make changes on your working directory 
 * Index: Stage the files and add snapshots of them to your staging area
@@ -97,4 +99,20 @@ It will temporarily save the changes that are not ready to be committed. That wa
 git stash
 ```
 
+## What is Wikidata?
 
+Wikidata is a secondary database project that gathers organized information for Wikipedia, Wikimedia Commons, other wikis in the Wikimedia movement, and beyond. It is open-source, collaborative, multilingual, and free.
+
+**Free:** The information on Wikidata is made available under the Creative Commons Public Domain Attribution 1.0 license, which permits its usage in a variety of contexts. Data may be copied, modified, and distributed without restriction, including for profit.
+
+**Collaboration:** Editors, who choose how to create and maintain material on Wikidata, enter and track data there. Additionally, Wikidata is updated by bots.
+
+**Multilingual:** Modify, use, explore, and reassess all support several languages. Editing in any language is both feasible and encouraged. The entered data is instantaneously available in other languages.
+
+**Secondary Database:** Wikidata keeps track of statements as well as their references to other databases and information about their sources. This supports the idea of verifiability and represents the range of information that is already accessible.
+
+**Collecting Structured Data:** High-level structure makes it possible for computers to interpret and "understand" the data, allowing for simple reuse by Wikimedia projects and other parties.
+
+**Support for Wikimedia wikis:** Wikidata contributes information boxes and connections to other languages to Wikipedia, making editing easier while also enhancing quality. All other languages can access updates in one language.
+
+**Anyone in the world:** Using Wikidata's application programming interface, anybody may utilize it in a wide variety of ways.

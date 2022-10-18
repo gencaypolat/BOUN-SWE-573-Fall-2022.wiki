@@ -17,7 +17,7 @@ The application must be served an environment to the users where they can collec
 13. Will the user be able to follow the other users?
 14. Will the user be able to edit his/her posts after they are posted?
 15. Should an each profile be able to created with unique email address?
-16. 
+
 ## Draft Requirements
 1. The theme color shall be white.
 2. User shall register to create an account with her email address.

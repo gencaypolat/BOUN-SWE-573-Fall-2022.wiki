@@ -2,7 +2,7 @@
 
 ## Home Page
 
-![image](https://user-images.githubusercontent.com/73085616/197769965-2264b76b-f7cb-4941-8cdd-5ace4d377d2b.png)
+![image](https://user-images.githubusercontent.com/73085616/197828398-e5feedf2-f6ed-4a81-84d0-9ef6bf290620.png)
 
 ## Sign Up Page
 

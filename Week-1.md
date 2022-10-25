@@ -1,4 +1,4 @@
-# Week 1
+# Research
 **Time Spent: 10h**
 
 The 1st week assignments are the following; 

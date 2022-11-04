@@ -4,7 +4,7 @@ The 1st week assignments are the following;
 * study Git as a version management system  
 * examine the Wikidata   
 * document the learnings by using the Wiki Markdown language
-## Introduction to Git
+# Introduction to Git
 Git is a widely used version control system for tracking the changes of the software development projects. It is free for everyone and used to handle projects in any scale. 
 Git allows multiple project members to contribute to the project on a non-linear development with countless branches. It is very important and critical feature of Git, because software developers may experience conflicts with each other, especially while they are building a new feature on the project. For this purpose Git uses branches to save your changes until they are complete. While the master branch (the main branch) is stable, you can work on a branch. When you're finished, you can combine it with the main branch. In this way, Git allows users to create multiple branches where they find an environment to work on and review other team members' code. The new features are then merged into the main branch, and the system alerts the user if there are any conflicts between the codes. Additionally, Git allows for the logging of changes and the creation of versions with tags, meaning that developers can use git to roll back to earlier versions and earlier commits.
 
@@ -17,7 +17,7 @@ Three stages exist in the Git workflow;
 
 Link for the Youtube video that explains GitHub issues: https://www.youtube.com/watch?v=RGOj5yH7evk&t=823s
 
-## Basic Git Commands
+# Basic Git Commands
 * git init
 
 It creates a new local Git repository in the current repository.
@@ -101,7 +101,7 @@ It will temporarily save the changes that are not ready to be committed. That wa
 git stash
 ```
 
-## What is Wikidata?
+# What is Wikidata?
 
 Wikidata is a secondary database project that gathers organized information for Wikipedia, Wikimedia Commons, other wikis in the Wikimedia movement, and beyond. It is open-source, collaborative, multilingual, and free.
 

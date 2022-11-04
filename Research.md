@@ -101,7 +101,7 @@ It will temporarily save the changes that are not ready to be committed. That wa
 git stash
 ```
 
-# What is Wikidata?
+# Wikidata?
 
 Wikidata is a secondary database project that gathers organized information for Wikipedia, Wikimedia Commons, other wikis in the Wikimedia movement, and beyond. It is open-source, collaborative, multilingual, and free.
 

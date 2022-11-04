@@ -1,5 +1,3 @@
-# Mock Up Screens
-
 ## Home Page
 
 ![image](https://user-images.githubusercontent.com/73085616/197828398-e5feedf2-f6ed-4a81-84d0-9ef6bf290620.png)

@@ -8,3 +8,6 @@ I work as Junior Software Developer at Atez for 1 year, before that I was workin
 ## Motivation
 ### Welcome to my Wiki Page!
 This repo has been created by me for SWE 573 2022 Fall Semeter. I will share my whole researches and works here. If you want to find my weekly assignments and my path to finalize each assignment, please [click](https://github.com/gencaypolat/BOUN-SWE-573-Fall-2022/wiki/1.-Timeline)!
+
+## Application Deployment URL
+You can visit and use the application via http://3.64.217.219/
